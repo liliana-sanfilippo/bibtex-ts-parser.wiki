@@ -79,6 +79,23 @@ const setters: { [K in keyof Entry]?: (e: Entry, v: string) => void } = {
 };
 ```
 
+# Adding new BibTeX fields
+
+### Add field to `Entry` in `src/core/type.ts` and `src/index.ts`.
+
+```typescript
+export interface Entry {
+        id: string,
+}
+```
+
+### Add field to `setters` in `src/bibtex_generator.ts`.
+
+```typescript
+const setters: { [K in keyof Entry]?: (e: Entry, v: string) => void } = {
+    title:     (e,v) => { e.title = v; }
+}
+```
 
 
 
