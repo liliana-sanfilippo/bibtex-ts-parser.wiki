@@ -69,15 +69,6 @@ visitArticle(ctx: ArticleContext) {
     }
 ```
 
-### Include type in bibtex Generator 
-
-Add type to setters constants in `src/bibtex_generator.ts`.
-
-```typescript
-const setters: { [K in keyof Entry]?: (e: Entry, v: string) => void } = {
-    title:     (e,v) => { e.title = v; }
-};
-```
 
 # Adding new BibTeX fields
 
