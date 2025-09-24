@@ -65,7 +65,8 @@ Add visitor Method
 
 ```typescript
 visitArticle(ctx: ArticleContext) {
-        return this.newEntry(EntryTypeEnum.ARTICLE, ctx);
+        const idNode = ctx.IDENTIFIER();
+        return this.newEntry(EntryTypeEnum.ARTICLE, ctx, idNode);
     }
 ```
 
