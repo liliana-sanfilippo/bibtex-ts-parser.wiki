@@ -44,6 +44,8 @@ TODO: collection + mvcollection & periodical + suppperiodical  & reference + mvr
 
 ### Non-standard 
 
+|@type|translated to (optional)|
+|--|--|
 |audio||
 |movie|video|
 |software||
