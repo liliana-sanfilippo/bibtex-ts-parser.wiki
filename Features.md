@@ -66,6 +66,7 @@ TODO: commentary & image & jurisdiction & legislation & legal & letter & music &
 |--|--|
 |genai||
 
+TODO: bachelor thesis & igem wiki
 
 # Fields
 
