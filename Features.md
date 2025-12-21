@@ -5,12 +5,14 @@
 |@type|translated to (optional)|
 |--|--|
 |article||
-|article||
-|article||
-|article||
-|article||
-|article||
-|article||
+|audio||
+|book||
+|booklet||
+|conference|inproceedings|
+|inbook||
+|incollection||
+|inproceedings||
+|inproceedings||
 
 
 ## Additonal types
