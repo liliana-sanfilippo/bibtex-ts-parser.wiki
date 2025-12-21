@@ -65,3 +65,19 @@ TODO: commentary & image & jurisdiction & legislation & legal & letter & music &
 |@type|translated to (optional)|
 |--|--|
 |genai||
+
+
+# Fields
+
+
+|||||||
+|--|--|--|--|--|--|
+|address||author|booktitle|chapter||
+|edition||||||
+|||||||
+
+TODO: 
+
+|||
+|--|--|
+|annote||
