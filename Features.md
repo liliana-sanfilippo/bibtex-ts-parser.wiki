@@ -69,15 +69,47 @@ TODO: commentary & image & jurisdiction & legislation & legal & letter & music &
 
 # Fields
 
+| Name |
+|----------|
+| abstract |
+| accessdate |
+| address |
+| author |
+| booktitle |
+| chapter |
+| copyright |
+| date |
+| day |
+| doi |
+| edition |
+| editor |
+| eventdate |
+| eventtitle |
+| holder |
+| howpublished |
+| id |
+| institution |
+| isbn |
+| issn |
+| journal |
+| keyword |
+| language |
+| month |
+| note |
+| number |
+| organization |
+| pages |
+| publisher |
+| school |
+| series |
+| subtitle |
+| title |
+| type |
+| url |
+| urldate |
+| venue |
+| version |
+| volume |
+| year |
 
-|||||||
-|--|--|--|--|--|--|
-|address||author|booktitle|chapter||
-|edition||||||
-|||||||
-
-TODO: 
-
-|||
-|--|--|
-|annote||
+Possible additions: See https://mirror.dogado.de/tex-archive/macros/latex/contrib/biblatex/doc/biblatex.pdf 
