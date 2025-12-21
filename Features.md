@@ -21,7 +21,9 @@ See https://ftp.fau.de/ctan/biblio/bibtex/base/btxdoc.pdf
 |techreport||
 |unpublished||
 
-## Additional biblatex sttypes
+## Additional biblatex types
+
+See https://mirror.dogado.de/tex-archive/macros/latex/contrib/biblatex/doc/biblatex.pdf
 
 ### Standard 
 
